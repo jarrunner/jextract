@@ -1,6 +1,6 @@
 # jextract-teavm
 
-TeaVM `@Import` bindings generated from real C headers, using jextract's own libclang front end. It lives in a fork of jextract (this repository, `teavm/`). Its main user is [jr](https://github.com/jarrunner/jr), which generates its Win32 and POSIX bindings with it (`jr/bindings/windows/gen-bindings.cmd`, `jr/bindings/posix/gen-bindings-posix.sh`).
+TeaVM `@Import` bindings generated from real C headers, using jextract's own libclang front end. It lives in a fork of jextract (this repository, `teavm/`). Its main user is [jr](https://github.com/jarrunner/jr), which generates its Win32 and POSIX bindings with it ([`bindings/windows/gen-bindings.cmd`](https://github.com/jarrunner/jr/blob/main/bindings/windows/gen-bindings.cmd), [`bindings/posix/gen-bindings-posix.sh`](https://github.com/jarrunner/jr/blob/main/bindings/posix/gen-bindings-posix.sh)).
 
 You list names. The tool asks clang what each name is (function, constant, struct) and writes what the headers say. It never asks you for a type, a width, an offset or a value, so there is no place to type a wrong one.
 

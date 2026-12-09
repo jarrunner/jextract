@@ -1,5 +1,7 @@
 ## Jextract
 
+> **This is jarrunner's fork of jextract**, kept for [jr](https://github.com/jarrunner/jr), a Java launcher compiled to a native program with TeaVM. The default branch, `teavm`, is upstream jextract plus one fix meant for upstream (wide-string macros) and one new module, [`teavm/`](teavm/README.md): a generator of TeaVM `@Import` bindings from real C headers, built on jextract's own parser (Apache License 2.0). The details: [JARRUNNER.md](JARRUNNER.md). For jextract itself, see [openjdk/jextract](https://github.com/openjdk/jextract). The rest of this page is jextract's own README.
+
 `jextract` is a tool which mechanically generates Java bindings from native library headers. This tools leverages the [clang C API](https://clang.llvm.org/doxygen/group__CINDEX.html) in order to parse the headers associated with a given native library, and the generated Java bindings build upon the [Foreign Function & Memory API](https://openjdk.java.net/jeps/454). The `jextract` tool was originally developed in the context of [Project Panama](https://openjdk.java.net/projects/panama/) (and then made available in the Project Panama [Early Access binaries](https://jdk.java.net/panama/)).
 
 :bulb: For instruction on how to use the jextract tool, please refer to the guide [here](doc/GUIDE.md).
